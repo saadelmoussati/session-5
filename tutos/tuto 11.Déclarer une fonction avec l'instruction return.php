@@ -21,3 +21,4 @@ function get_derniers_articles() {
             'categorie_couleur' => 'rose'
         ]
     ];
+}
